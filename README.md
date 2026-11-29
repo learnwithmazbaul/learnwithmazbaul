@@ -1,6 +1,6 @@
 ### Hi there 👋, Hi there 👋, my name is Mazbaul Islam
 #### I am Full Stack Laravel Developer
-![I am Full Stack Laravel Developer](https://github.com/learnwithmazbaul/github-profile-banner-design.jpg)
+![I am Full Stack Laravel Developer](https://github.com/learnwithmazbaul/learnwithmazbaul/blob/main/github-profile-banner-design.jpg)
 
 I made this project just for fun, it allows you to create nice and simple GitHub Readme files that you can copy/paste and use in your profile.
 
